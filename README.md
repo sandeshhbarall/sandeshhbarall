@@ -9,3 +9,4 @@ I'm Sandesh Baral, a passionate web application developer.
 - 📫 How to reach me: **sandeshbaral955@gmail.com**  
 - 😄 Pronouns: **He/Him**  
 - ⚡ Fun fact: **I love turning ideas into functional web applications!**
+- Completed Bachelors degree within 21 years.
